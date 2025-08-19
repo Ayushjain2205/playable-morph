@@ -7,23 +7,23 @@ import {
 } from "viem";
 import { baseSepolia } from "viem/chains";
 
-// Define Citrea testnet chain
-const citreaTestnet = {
-  id: 5115,
-  name: "Citrea Testnet",
+// Define Core testnet chain
+const coreTestnet = {
+  id: 1114,
+  name: "Core Testnet",
   nativeCurrency: {
-    name: "Citrea",
-    symbol: "CTR",
+    name: "Core",
+    symbol: "CORE",
     decimals: 18,
   },
   rpcUrls: {
-    default: { http: ["https://rpc.testnet.citrea.xyz"] },
-    public: { http: ["https://rpc.testnet.citrea.xyz"] },
+    default: { http: ["https://rpc.test2.btcs.network"] },
+    public: { http: ["https://rpc.test2.btcs.network"] },
   },
   blockExplorers: {
     default: {
-      name: "Citrea Explorer",
-      url: "https://explorer.testnet.citrea.xyz",
+      name: "BTCS Explorer",
+      url: "https://scan.test2.btcs.network/",
     },
   },
   testnet: true,
@@ -417,8 +417,8 @@ export const GAME_TOKEN_ABI = [
 
 // Contract addresses (update these after deployment)
 export const CONTRACT_ADDRESSES = {
-  GAME_TOKEN_FACTORY: "0xbba27ecb7Cd7936639381893a515f91E66Ae630f", // Deployed on Citrea testnet
-  GAME_TOKEN_TEMPLATE: "0xA932D71F4f79Cb04AC6569cEbd89fCe752ba9C65", // Deployed on Citrea testnet
+  GAME_TOKEN_FACTORY: "0xab8CF91658009e0Eb123c60bCe2120A7E13C9ff2", // Deployed on Core testnet
+  GAME_TOKEN_TEMPLATE: "0x0882CAc0fBe26ACA9fdED8a88A6f6c2043609D6C", // Deployed on Core testnet
 } as const;
 
 // Types
@@ -464,9 +464,9 @@ export interface BurnTokenParams {
 
 // Utility functions
 export function createContractClients(
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ) {
-  const chain = network === "citrea" ? citreaTestnet : baseSepolia;
+  const chain = network === "core" ? coreTestnet : baseSepolia;
 
   const publicClient = createPublicClient({
     chain,
@@ -481,9 +481,9 @@ export function createContractClients(
 
 export function createWalletContractClient(
   walletClient: any,
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ) {
-  const chain = network === "citrea" ? citreaTestnet : baseSepolia;
+  const chain = network === "core" ? coreTestnet : baseSepolia;
 
   return createWalletClient({
     chain,
@@ -495,7 +495,7 @@ export function createWalletContractClient(
 export async function createGameToken(
   walletClient: any,
   params: CreateGameTokenParams,
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ): Promise<{ gameId: number; tokenAddress: Address }> {
   const { publicClient } = createContractClients(network);
   const walletContractClient = createWalletContractClient(
@@ -544,7 +544,7 @@ export async function createGameToken(
 
 export async function getGameInfo(
   gameId: number,
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ): Promise<GameInfo> {
   const { publicClient } = createContractClients(network);
 
@@ -570,7 +570,7 @@ export async function getGameInfo(
 
 export async function getGameMetadata(
   tokenAddress: Address,
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ): Promise<GameMetadata> {
   const { publicClient } = createContractClients(network);
 
@@ -594,7 +594,7 @@ export async function mintTokens(
   walletClient: any,
   tokenAddress: Address,
   params: MintTokenParams,
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ): Promise<void> {
   const { publicClient } = createContractClients(network);
   const walletContractClient = createWalletContractClient(
@@ -621,7 +621,7 @@ export async function burnTokens(
   walletClient: any,
   tokenAddress: Address,
   params: BurnTokenParams,
-  network: "citrea" | "baseSepolia" = "citrea",
+  network: "core" | "baseSepolia" = "core",
 ): Promise<void> {
   const { publicClient } = createContractClients(network);
   const walletContractClient = createWalletContractClient(

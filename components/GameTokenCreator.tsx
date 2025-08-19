@@ -656,7 +656,7 @@ export default function GameTokenCreator() {
       <div className="rounded-lg border border-green-500/50 bg-green-500/20 p-6">
         <h3 className="mb-2 text-lg font-semibold">✅ Contracts Deployed</h3>
         <p className="mb-4 text-sm text-gray-300">
-          The contracts are deployed on Citrea testnet and ready for testing.
+          The contracts are deployed on Core testnet and ready for testing.
         </p>
         <div className="space-y-1 text-sm">
           <p>
@@ -671,16 +671,16 @@ export default function GameTokenCreator() {
               {CONTRACT_ADDRESSES.GAME_TOKEN_TEMPLATE}
             </code>
           </p>
-          <p>• Network: Citrea Testnet (Chain ID: 5115)</p>
+          <p>• Network: Core Testnet (Chain ID: 1114)</p>
           <p>
-            • Get testnet CTR from{" "}
+            • Get testnet CORE from{" "}
             <a
-              href="https://faucet.citrea.xyz/"
+              href="https://faucet.core.org/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-300 underline hover:text-blue-200"
             >
-              Citrea Faucet
+              Core Faucet
             </a>
           </p>
         </div>

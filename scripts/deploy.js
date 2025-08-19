@@ -1,7 +1,7 @@
 const { ethers } = require("hardhat");
 
 async function main() {
-  console.log("🚀 Starting deployment...");
+  console.log("🚀 Starting deployment to Core testnet...");
 
   // Get the deployer account
   const signers = await ethers.getSigners();
@@ -25,6 +25,15 @@ async function main() {
   const network = await ethers.provider.getNetwork();
   console.log("Network:", network.name);
   console.log("Chain ID:", network.chainId);
+
+  // Verify we're on Core testnet
+  if (network.chainId !== 1114n) {
+    console.error("❌ Please deploy to Core testnet (chainId: 1114)");
+    console.log(
+      "💡 Use: npx hardhat run scripts/deploy.js --network coreTestnet",
+    );
+    process.exit(1);
+  }
 
   // Deploy GameToken template first
   console.log("\n📦 Deploying GameToken template...");

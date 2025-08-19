@@ -539,7 +539,7 @@ export default function CodeViewer({
                   >
                     <div>
                       <a
-                        href={`https://explorer.testnet.citrea.xyz/tx/${result.hash}`}
+                        href={`https://scan.test2.btcs.network/tx/${result.hash}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-blue-600 underline"
@@ -547,16 +547,16 @@ export default function CodeViewer({
                         View Transaction
                       </a>
                     </div>
-                    <div>
+                    {/* <div>
                       <a
-                        href={`https://explorer.testnet.citrea.xyz/address/${result.address}`}
+                        href={`https://scan.test2.btcs.network/address/${result.address}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-blue-600 underline"
                       >
                         View Coin
                       </a>
-                    </div>
+                    </div> */}
                   </div>
                   <button
                     className="pixelated-action-button bg-bubblegumPink text-plumPurple gap-2 px-6 py-3 font-heading font-bold"

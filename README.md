@@ -1,19 +1,19 @@
 ## 🛠️ About Playable.ai
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Playable.ai-brightgreen?style=for-the-badge&logo=game-controller)](https://playable-citrea.netlify.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Playable.ai-brightgreen?style=for-the-badge&logo=game-controller)](https://playable-core.netlify.app/)
 
 **Playable.ai** is a **vibe-coding platform** that turns plain-English prompts into fully playable mini-arcade games—instantly. It's built for designers, hackers, streamers, and anyone who wants to ship fun, experimental games with zero code.
 
-### 🔗 Smart Contracts (Citrea Testnet)
+### 🔗 Smart Contracts (Core Testnet)
 
-- **GameTokenFactory**: [`0xbba27ecb7Cd7936639381893a515f91E66Ae630f`](https://explorer.testnet.citrea.xyz/address/0xbba27ecb7Cd7936639381893a515f91E66Ae630f)
-- **GameToken Template**: [`0x0F1A3C7Cc0E0B8a4D5bFCB4a4E7B4e6B4F5F5F5F`](https://explorer.testnet.citrea.xyz/address/0x0F1A3C7Cc0E0B8a4D5bFCB4a4E7B4e6B4F5F5F5F)
+- **GameTokenFactory**: [`0xab8CF91658009e0Eb123c60bCe2120A7E13C9ff2`](https://scan.test2.btcs.network/address/0xab8CF91658009e0Eb123c60bCe2120A7E13C9ff2)
+- **GameToken Template**: [`0x0882CAc0fBe26ACA9fdED8a88A6f6c2043609D6C`](https://scan.test2.btcs.network/address/0x0882CAc0fBe26ACA9fdED8a88A6f6c2043609D6C)
 
 But Playable.ai isn't just about building—it's about owning.
 
 Each game you create is **minted as its own GameCoin**—a unique ERC-20 token that unlocks access, funding, and monetisation the moment your game goes live.
 
-[🌀 Live Demo](https://playable-citrea.netlify.app/)
+[🌀 Live Demo](https://playable-core.netlify.app/)
 [🎥 Demo Video](https://drive.google.com/file/d/17L4Q3RL4iNLjKDDvhJ-6Zvct_y8Vh_iW/view?usp=drive_link)
 
 ---
@@ -21,7 +21,7 @@ Each game you create is **minted as its own GameCoin**—a unique ERC-20 token t
 ### ✨ Key Features
 
 - ⚡ **Prompt-to-Game Flow**: Describe a concept and Playable.ai auto-generates art, code, music, and deployment in seconds.
-- 🪙 **GameCoins = Citrea Tokens**: Every game launches with a dedicated token (e.g., $BLAST) that has built-in liquidity and creator royalties.
+- 🪙 **GameCoins = Core Tokens**: Every game launches with a dedicated token (e.g., $BLAST) that has built-in liquidity and creator royalties.
 - 🔐 **Token-Gated Modes**: Use your GameCoin balance to unlock extra levels, cosmetic skins, or multiplayer lobbies.
 - 🏆 **Reward Loops**: The most active players and top-score wallets receive automatic airdrops of GameCoin.
 - 💸 **Built-in Monetisation**: Sell power-ups, crowdfund expansions, or run limited-time challenges—all paid in your game's token.
@@ -31,7 +31,7 @@ Each game you create is **minted as its own GameCoin**—a unique ERC-20 token t
 
 ### 💡 Why Playable.ai?
 
-While other no-code tools let you build, **Playable.ai lets you build and own**. GameCoins (minted on Citrea) create sustainable, community-powered micro-arcades where:
+While other no-code tools let you build, **Playable.ai lets you build and own**. GameCoins (minted on Core) create sustainable, community-powered micro-arcades where:
 
 - **Players fund the features they want** and earn for their engagement
 - **Creators capture upside** from every play-through, remix, or token trade
@@ -41,9 +41,9 @@ Launch a game, mint its coin, and watch your idea evolve into a living arcade ec
 
 ---
 
-### 🔗 Powered by Citrea
+### 🔗 Powered by Core
 
-We use the **GameTokenFactory** smart contracts deployed on Citrea testnet to mint ERC-20 tokens for each game. This enables seamless, cost-effective token creation that feels native to the game creation flow.
+We use the **GameTokenFactory** smart contracts deployed on Core testnet to mint ERC-20 tokens for each game. This enables seamless, cost-effective token creation that feels native to the game creation flow.
 
 ---
 

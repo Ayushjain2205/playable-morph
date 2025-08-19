@@ -1,7 +1,0 @@
-{
-  "gameTokenTemplate": "0xA932D71F4f79Cb04AC6569cEbd89fCe752ba9C65",
-  "gameTokenFactory": "0xbba27ecb7Cd7936639381893a515f91E66Ae630f",
-  "deployer": "0x37fcE72a7397E5FDdEe880F9AAafC26d0F751782",
-  "network": "citreaTestnet",
-  "chainId": 5115
-}

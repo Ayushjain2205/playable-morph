@@ -18,24 +18,24 @@ import { XCircleIcon } from "@heroicons/react/20/solid";
 import { MODELS, SUGGESTED_PROMPTS } from "@/lib/constants";
 import { ConnectButton } from "thirdweb/react";
 import { client } from "@/lib/client";
-// Custom Citrea chain definition since it's not in thirdweb/chains
-const citreaTestnet = {
-  id: 5115,
-  name: "Citrea Testnet",
+// Custom Core chain definition since it's not in thirdweb/chains
+const coreTestnet = {
+  id: 1114,
+  name: "Core Testnet",
   nativeCurrency: {
-    name: "Citrea",
-    symbol: "CTR",
+    name: "Core",
+    symbol: "CORE",
     decimals: 18,
   },
-  rpc: "https://rpc.testnet.citrea.xyz",
+  rpc: "https://rpc.test2.btcs.network",
   rpcUrls: {
-    default: { http: ["https://rpc.testnet.citrea.xyz"] },
-    public: { http: ["https://rpc.testnet.citrea.xyz"] },
+    default: { http: ["https://rpc.test2.btcs.network"] },
+    public: { http: ["https://rpc.test2.btcs.network"] },
   },
   blockExplorers: [
     {
-      name: "Citrea Explorer",
-      url: "https://explorer.testnet.citrea.xyz",
+      name: "BTCS Explorer",
+      url: "https://scan.test2.btcs.network/",
     },
   ],
   testnet: true as const,
@@ -302,7 +302,7 @@ export default function Home() {
             </span>
           </div>
           <div>
-            <ConnectButton client={client} chain={citreaTestnet} />
+            <ConnectButton client={client} chain={coreTestnet} />
           </div>
         </div>
       </header>

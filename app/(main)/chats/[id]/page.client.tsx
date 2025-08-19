@@ -21,23 +21,23 @@ import {
 } from "@rainbow-me/rainbowkit";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
-// Citrea testnet config for RainbowKit
-const citreaTestnet = {
-  id: 5115,
-  name: "Citrea Testnet",
+// Core testnet config for RainbowKit
+const coreTestnet = {
+  id: 1114,
+  name: "Core Testnet",
   nativeCurrency: {
-    name: "Citrea",
-    symbol: "CTR",
+    name: "Core",
+    symbol: "CORE",
     decimals: 18,
   },
   rpcUrls: {
-    default: { http: ["https://rpc.testnet.citrea.xyz"] },
-    public: { http: ["https://rpc.testnet.citrea.xyz"] },
+    default: { http: ["https://rpc.test2.btcs.network"] },
+    public: { http: ["https://rpc.test2.btcs.network"] },
   },
   blockExplorers: {
     default: {
-      name: "Citrea Explorer",
-      url: "https://explorer.testnet.citrea.xyz",
+      name: "BTCS Explorer",
+      url: "https://scan.test2.btcs.network/",
     },
   },
   testnet: true,
@@ -45,10 +45,10 @@ const citreaTestnet = {
 
 const config = getDefaultConfig({
   appName: "ZappForge",
-  projectId: "zappforge-citrea-testnet",
-  chains: [citreaTestnet],
+  projectId: "zappforge-core-testnet",
+  chains: [coreTestnet],
   transports: {
-    [citreaTestnet.id]: http("https://rpc.testnet.citrea.xyz"),
+    [coreTestnet.id]: http("https://rpc.test2.btcs.network"),
   },
 });
 
